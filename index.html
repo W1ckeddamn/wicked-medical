@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна — Wicked Medical</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.svg" alt="Логотип Wicked Medical"></a>
+    <nav>
+      <ul>
+        <li class="active"><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li>
+          <a href="services.html">Послуги</a>
+          <ul class="submenu">
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </li>
+        <li><a href="doctors.html">Лікарі</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li id="login-link"><a href="login.html">Авторизація</a></li>
+      </ul>
+    </nav>
+    <a href="order.html" class="btn header-btn">Записатися</a>
+  </header>
+  <main>
+
+    <section class="container hero">
+      <div>
+        <h1>Wicked Medical</h1>
+        <p class="hero-slogan">Здоров'я без компромісів</p>
+        <p class="hero-text">Терапія, кардіологія, лабораторія та УЗД у Нікудах, біля метро Нікуди-Центральна. Записатися можна на сайті або за телефоном.</p>
+        <div class="hero-buttons">
+          <a href="order.html" class="btn">Записатися</a>
+          <a href="services.html" class="btn btn--outline">Наші послуги</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1631815590058-860e4f83c1e8?w=1000&h=1100&fit=crop&crop=faces&auto=format&q=80" alt="Лікарка вимірює тиск пацієнтці">
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Послуги клініки</h2>
+            <p>Консультації, аналізи та діагностика в одній клініці.</p>
+          </div>
+          <a href="services.html" class="btn btn--outline">Усі послуги</a>
+        </div>
+        <div class="grid grid-4">
+          <article class="card service-card">
+            <div class="service-card__icon"><img src="images/icons/therapy.svg" alt=""></div>
+            <h3>Терапія</h3>
+            <p>Консультації терапевта, профілактичні огляди, довідки та лікарняні.</p>
+            <div class="service-card__footer">
+              <span class="price">від 450 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card">
+            <div class="service-card__icon"><img src="images/icons/cardiology.svg" alt=""></div>
+            <h3>Кардіологія</h3>
+            <p>ЕКГ, УЗД серця, добовий моніторинг тиску та консультація кардіолога.</p>
+            <div class="service-card__footer">
+              <span class="price">від 650 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card">
+            <div class="service-card__icon"><img src="images/icons/analysis.svg" alt=""></div>
+            <h3>Аналізи</h3>
+            <p>Загальні та біохімічні аналізи. Результати зазвичай готові наступного дня.</p>
+            <div class="service-card__footer">
+              <span class="price">від 120 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card">
+            <div class="service-card__icon"><img src="images/icons/diagnostics.svg" alt=""></div>
+            <h3>Діагностика</h3>
+            <p>УЗД органів, холтер та функціональна діагностика.</p>
+            <div class="service-card__footer">
+              <span class="price">від 500 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container about-grid">
+        <div>
+          <h2>Як ми працюємо</h2>
+          <p>Кілька речей, які для нас важливі.</p>
+          <a href="about.html" class="btn">Про клініку</a>
+        </div>
+        <div class="grid grid-2">
+          <div class="feature">
+            <div class="icon-box"><img src="images/icons/shield.svg" alt=""></div>
+            <div><h3>Доказова медицина</h3><p>Лікуємо за чинними протоколами МОЗ.</p></div>
+          </div>
+          <div class="feature">
+            <div class="icon-box"><img src="images/icons/clock.svg" alt=""></div>
+            <div><h3>Без черг</h3><p>Записуємо з інтервалом, щоб у коридорі не було черги.</p></div>
+          </div>
+          <div class="feature">
+            <div class="icon-box"><img src="images/icons/check.svg" alt=""></div>
+            <div><h3>Результати онлайн</h3><p>Аналізи та висновки з’являються в особистому кабінеті.</p></div>
+          </div>
+          <div class="feature">
+            <div class="icon-box"><img src="images/icons/flask.svg" alt=""></div>
+            <div><h3>Власна лабораторія</h3><p>Аналізи робимо на місці, нікуди не відправляємо.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Лікарі</h2>
+          <a href="doctors.html" class="btn btn--outline">Усі лікарі</a>
+        </div>
+        <div class="grid grid-4">
+          <article class="card doctor-card" data-category="cardio">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Олена Коваль, кардіолог" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Олена Коваль</h3>
+              <p class="doctor-card__spec">Кардіолог</p>
+              <p class="doctor-card__exp">Стаж 12 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="therapy">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Андрій Мельник, терапевт" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Андрій Мельник</h3>
+              <p class="doctor-card__spec">Терапевт</p>
+              <p class="doctor-card__exp">Стаж 9 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="diag">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1770134223774-13b735e29201?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Ірина Шевченко, лікар узд-діагностики" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Ірина Шевченко</h3>
+              <p class="doctor-card__spec">Лікар УЗД-діагностики</p>
+              <p class="doctor-card__exp">Стаж 15 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="lab">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1712215544003-af10130f8eb3?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Максим Бондар, лікар-лаборант" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Максим Бондар</h3>
+              <p class="doctor-card__spec">Лікар-лаборант</p>
+              <p class="doctor-card__exp">Стаж 7 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-dark.svg" alt="Wicked Medical">
+          <p>Багатопрофільна клініка у Нікудах: терапія, кардіологія, аналізи та діагностика.</p>
+        </div>
+        <div>
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="doctors.html">Лікарі</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="login.html">Особистий кабінет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <ul>
+            <li>м. Нікуди, вул. Курячого Горла, 404</li>
+            <li><a href="tel:+380000000000">+38 (000) 000-00-00</a></li>
+            <li><a href="mailto:zxcpudge4444@gmail.com">zxcpudge4444@gmail.com</a></li>
+            <li>Пн–Сб: 8:00–20:00, Нд: 9:00–15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wicked Medical</span>
+        <a href="#">Політика конфіденційності</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

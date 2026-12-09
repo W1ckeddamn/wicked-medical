@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="Wicked Medical">
+  <rect x="2" y="8" width="48" height="48" rx="12" fill="#1e232b" stroke="#2ee59d" stroke-width="2"/>
+  <path d="M26 20v24M14 32h24" stroke="#2ee59d" stroke-width="6" stroke-linecap="round"/>
+  <text x="62" y="35" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="2" fill="#e6e9ee">WICKED</text>
+  <text x="63" y="53" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="5" fill="#2ee59d">MEDICAL</text>
+</svg>

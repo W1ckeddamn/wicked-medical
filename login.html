@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Авторизація — Wicked Medical</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.svg" alt="Логотип Wicked Medical"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li>
+          <a href="services.html">Послуги</a>
+          <ul class="submenu">
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </li>
+        <li><a href="doctors.html">Лікарі</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li id="login-link" class="active"><a href="login.html">Авторизація</a></li>
+      </ul>
+    </nav>
+    <a href="order.html" class="btn header-btn">Записатися</a>
+  </header>
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <div class="auth">
+          <div class="auth__form">
+            <h1>Вхід до кабінету</h1>
+            <p>Тут можна переглянути результати аналізів і свої записи.</p>
+            <form class="form" action="#" method="post">
+              <div class="field">
+                <label for="l-login">Email або телефон</label>
+                <input id="l-login" name="login" type="text" placeholder="you@example.com" autocomplete="username" required>
+              </div>
+              <div class="field">
+                <label for="l-pass">Пароль</label>
+                <input id="l-pass" name="password" type="password" autocomplete="current-password" required>
+              </div>
+              <div class="form-links">
+                <label class="checkbox"><input type="checkbox" name="remember" checked> Запам’ятати мене</label>
+                <a href="#">Забули пароль?</a>
+              </div>
+              <button type="submit" class="btn btn--block">Увійти</button>
+              <p class="form-bottom">Немає акаунта? <a href="register.html">Зареєструватися</a></p>
+            </form>
+          </div>
+          <div class="auth__aside">
+            <h2>Особистий кабінет</h2>
+            <ul>
+              <li>Результати аналізів</li>
+              <li>Запис і перенесення візитів</li>
+              <li>Висновки лікарів</li>
+              <li>Нагадування про прийом</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-dark.svg" alt="Wicked Medical">
+          <p>Багатопрофільна клініка у Нікудах: терапія, кардіологія, аналізи та діагностика.</p>
+        </div>
+        <div>
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="doctors.html">Лікарі</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="login.html">Особистий кабінет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <ul>
+            <li>м. Нікуди, вул. Курячого Горла, 404</li>
+            <li><a href="tel:+380000000000">+38 (000) 000-00-00</a></li>
+            <li><a href="mailto:zxcpudge4444@gmail.com">zxcpudge4444@gmail.com</a></li>
+            <li>Пн–Сб: 8:00–20:00, Нд: 9:00–15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wicked Medical</span>
+        <a href="#">Політика конфіденційності</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

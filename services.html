@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Послуги — Wicked Medical</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.svg" alt="Логотип Wicked Medical"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li class="active">
+          <a href="services.html">Послуги</a>
+          <ul class="submenu">
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </li>
+        <li><a href="doctors.html">Лікарі</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li id="login-link"><a href="login.html">Авторизація</a></li>
+      </ul>
+    </nav>
+    <a href="order.html" class="btn header-btn">Записатися</a>
+  </header>
+  <main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Головна</a> / Послуги</div>
+      <h1>Наші послуги</h1>
+      <p>Ціни вказані за один прийом або одне дослідження.</p>
+    </div>
+  </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="chips" data-filter="#services-list" style="margin-bottom: 32px">
+          <button class="chip is-active" data-value="all">Усі послуги</button>
+          <button class="chip" data-value="therapy">Терапія</button>
+          <button class="chip" data-value="cardio">Кардіологія</button>
+          <button class="chip" data-value="lab">Аналізи</button>
+          <button class="chip" data-value="diag">Діагностика</button>
+        </div>
+        <div class="grid grid-4" id="services-list">
+          <article class="card service-card" data-category="therapy">
+            <div class="service-card__icon"><img src="images/icons/therapy.svg" alt=""></div>
+            <h3>Консультація терапевта</h3>
+            <p>Огляд, план обстеження та лікування, довідки й лікарняні.</p>
+            <div class="service-card__footer">
+              <span class="price">від 450 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="cardio">
+            <div class="service-card__icon"><img src="images/icons/cardiology.svg" alt=""></div>
+            <h3>Консультація кардіолога</h3>
+            <p>Огляд, ЕКГ та рекомендації щодо лікування.</p>
+            <div class="service-card__footer">
+              <span class="price">від 650 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="lab">
+            <div class="service-card__icon"><img src="images/icons/analysis.svg" alt=""></div>
+            <h3>Лабораторні аналізи</h3>
+            <p>Результати зазвичай готові наступного дня.</p>
+            <div class="service-card__footer">
+              <span class="price">від 120 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="diag">
+            <div class="service-card__icon"><img src="images/icons/diagnostics.svg" alt=""></div>
+            <h3>УЗД-діагностика</h3>
+            <p>УЗД для дорослих і дітей, висновок одразу.</p>
+            <div class="service-card__footer">
+              <span class="price">від 500 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="therapy">
+            <div class="service-card__icon"><img src="images/icons/therapy.svg" alt=""></div>
+            <h3>Профілактичний огляд</h3>
+            <p>Обстеження за один візит і консультація терапевта.</p>
+            <div class="service-card__footer">
+              <span class="price">від 2 900 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="cardio">
+            <div class="service-card__icon"><img src="images/icons/cardiology.svg" alt=""></div>
+            <h3>Холтер-моніторинг</h3>
+            <p>Запис ЕКГ протягом 24 годин з розшифровкою.</p>
+            <div class="service-card__footer">
+              <span class="price">від 1 200 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="lab">
+            <div class="service-card__icon"><img src="images/icons/analysis.svg" alt=""></div>
+            <h3>Загальний аналіз крові</h3>
+            <p>Розгорнутий аналіз з лейкоцитарною формулою та ШОЕ.</p>
+            <div class="service-card__footer">
+              <span class="price">від 180 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+          <article class="card service-card" data-category="diag">
+            <div class="service-card__icon"><img src="images/icons/diagnostics.svg" alt=""></div>
+            <h3>Функціональна діагностика</h3>
+            <p>Спірометрія, ЕЕГ та навантажувальні тести.</p>
+            <div class="service-card__footer">
+              <span class="price">від 600 ₴</span>
+              <a href="service.html" class="more-link">Детальніше</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Програми обстеження</h2>
+            <p>Кілька обстежень за один візит.</p>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <div class="card package">
+            <h3>Базовий</h3>
+            <div class="package__price">1 900 ₴</div>
+            <ul class="check-list"><li>Консультація терапевта</li><li>Загальний аналіз крові</li><li>Глюкоза та холестерин</li><li>ЕКГ</li></ul>
+            <a href="order.html" class="btn btn--block">Обрати програму</a>
+          </div>
+          <div class="card package">
+            <h3>Кардіо</h3>
+            <div class="package__price">3 400 ₴</div>
+            <ul class="check-list"><li>Консультація кардіолога</li><li>ЕКГ з розшифровкою</li><li>УЗД серця (ЕхоКГ)</li><li>Ліпідограма</li><li>Добовий моніторинг тиску</li></ul>
+            <a href="order.html" class="btn btn--block">Обрати програму</a>
+          </div>
+          <div class="card package">
+            <h3>Розширений</h3>
+            <div class="package__price">5 900 ₴</div>
+            <ul class="check-list"><li>Терапевт і кардіолог</li><li>Розширена біохімія</li><li>УЗД черевної порожнини</li><li>ЕКГ та ЕхоКГ</li><li>Підсумкова консультація</li></ul>
+            <a href="order.html" class="btn btn--block">Обрати програму</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-dark.svg" alt="Wicked Medical">
+          <p>Багатопрофільна клініка у Нікудах: терапія, кардіологія, аналізи та діагностика.</p>
+        </div>
+        <div>
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="doctors.html">Лікарі</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="login.html">Особистий кабінет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <ul>
+            <li>м. Нікуди, вул. Курячого Горла, 404</li>
+            <li><a href="tel:+380000000000">+38 (000) 000-00-00</a></li>
+            <li><a href="mailto:zxcpudge4444@gmail.com">zxcpudge4444@gmail.com</a></li>
+            <li>Пн–Сб: 8:00–20:00, Нд: 9:00–15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wicked Medical</span>
+        <a href="#">Політика конфіденційності</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

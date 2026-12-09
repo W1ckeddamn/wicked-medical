@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запис на прийом — Wicked Medical</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.svg" alt="Логотип Wicked Medical"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li>
+          <a href="services.html">Послуги</a>
+          <ul class="submenu">
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </li>
+        <li><a href="doctors.html">Лікарі</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li id="login-link"><a href="login.html">Авторизація</a></li>
+      </ul>
+    </nav>
+    <a href="order.html" class="btn header-btn">Записатися</a>
+  </header>
+  <main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Головна</a> / Запис на прийом</div>
+      <h1>Запис на прийом</h1>
+      <p>Оберіть послугу, лікаря та час прийому.</p>
+    </div>
+  </section>
+
+    <section class="section">
+      <div class="container layout-aside">
+        <form class="card" id="order-form" action="#" method="post">
+          <div class="form-step">
+            <h2>1. Послуга та лікар</h2>
+            <div class="form-row">
+              <div class="field">
+                <label for="o-service">Послуга</label>
+                <select id="o-service" name="service">
+                  <option value="Консультація терапевта" data-price="450">Консультація терапевта</option>
+                  <option value="Консультація кардіолога" data-price="650" selected>Консультація кардіолога</option>
+                  <option value="УЗД-діагностика" data-price="500">УЗД-діагностика</option>
+                  <option value="Лабораторні аналізи" data-price="120">Лабораторні аналізи</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="o-doctor">Лікар</label>
+                <select id="o-doctor" name="doctor">
+                  <option value="Олена Коваль" selected>Олена Коваль (кардіолог)</option>
+                  <option value="Андрій Мельник">Андрій Мельник (терапевт)</option>
+                  <option value="Ірина Шевченко">Ірина Шевченко (лікар узд-діагностики)</option>
+                  <option value="Максим Бондар">Максим Бондар (лікар-лаборант)</option>
+                  <option value="Наталія Ткаченко">Наталія Ткаченко (функціональна діагностика)</option>
+                  <option value="Сергій Кравченко">Сергій Кравченко (кардіолог)</option>
+                  <option value="Юлія Олійник">Юлія Олійник (сімейний лікар)</option>
+                  <option value="Віктор Гончар">Віктор Гончар (головний лікар, терапевт)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="form-step">
+            <h2>2. Дата</h2>
+            <div class="slots">
+              <label class="slot"><input type="radio" name="date" value="Пн, 14 грудня"><span><small>Пн</small>14</span></label>
+              <label class="slot"><input type="radio" name="date" value="Вт, 15 грудня" checked><span><small>Вт</small>15</span></label>
+              <label class="slot"><input type="radio" name="date" value="Ср, 16 грудня"><span><small>Ср</small>16</span></label>
+              <label class="slot"><input type="radio" name="date" value="Чт, 17 грудня"><span><small>Чт</small>17</span></label>
+              <label class="slot"><input type="radio" name="date" value="Пт, 18 грудня"><span><small>Пт</small>18</span></label>
+              <label class="slot"><input type="radio" name="date" value="Сб, 19 грудня"><span><small>Сб</small>19</span></label>
+              <label class="slot"><input type="radio" name="date" value="Нд, 20 грудня"><span><small>Нд</small>20</span></label>
+            </div>
+          </div>
+          <div class="form-step">
+            <h2>3. Час</h2>
+            <div class="slots slots--time">
+              <label class="slot"><input type="radio" name="time" value="09:00"><span>09:00</span></label>
+              <label class="slot"><input type="radio" name="time" value="09:40"><span>09:40</span></label>
+              <label class="slot"><input type="radio" name="time" value="10:20" disabled><span>10:20</span></label>
+              <label class="slot"><input type="radio" name="time" value="11:00"><span>11:00</span></label>
+              <label class="slot"><input type="radio" name="time" value="11:40" disabled><span>11:40</span></label>
+              <label class="slot"><input type="radio" name="time" value="12:20"><span>12:20</span></label>
+              <label class="slot"><input type="radio" name="time" value="14:30" checked><span>14:30</span></label>
+              <label class="slot"><input type="radio" name="time" value="15:10"><span>15:10</span></label>
+              <label class="slot"><input type="radio" name="time" value="15:50"><span>15:50</span></label>
+              <label class="slot"><input type="radio" name="time" value="16:30"><span>16:30</span></label>
+              <label class="slot"><input type="radio" name="time" value="17:10" disabled><span>17:10</span></label>
+              <label class="slot"><input type="radio" name="time" value="17:50"><span>17:50</span></label>
+            </div>
+          </div>
+          <div class="form-step">
+            <h2>4. Ваші дані</h2>
+            <div class="form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="o-name">Ім'я та прізвище</label>
+                  <input id="o-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="o-phone">Телефон</label>
+                  <input id="o-phone" name="phone" type="tel" placeholder="+38 (0__) ___-__-__" autocomplete="tel" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="o-comment">Коментар для лікаря</label>
+                <textarea id="o-comment" name="comment" placeholder="Коротко опишіть скарги (необов’язково)"></textarea>
+              </div>
+            </div>
+          </div>
+          <div class="form-submit">
+            <label class="checkbox"><input type="checkbox" name="sms" checked> Надіслати нагадування в SMS</label>
+            <button type="submit" class="btn">Підтвердити запис</button>
+          </div>
+        </form>
+
+        <aside class="card side-card summary">
+          <h3>Ваш запис</h3>
+          <dl>
+            <div><dt>Послуга</dt><dd id="sum-service">Консультація кардіолога</dd></div>
+            <div><dt>Лікар</dt><dd id="sum-doctor">Олена Коваль</dd></div>
+            <div><dt>Дата</dt><dd id="sum-date">Вт, 15 грудня</dd></div>
+            <div><dt>Час</dt><dd id="sum-time">14:30</dd></div>
+            <div><dt>Адреса</dt><dd>вул. Курячого Горла, 404</dd></div>
+          </dl>
+          <div class="summary__total">
+            <span>До сплати</span>
+            <span class="side-card__price" id="sum-price">650 ₴</span>
+          </div>
+          <p class="note">Оплата на місці після прийому.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-dark.svg" alt="Wicked Medical">
+          <p>Багатопрофільна клініка у Нікудах: терапія, кардіологія, аналізи та діагностика.</p>
+        </div>
+        <div>
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="doctors.html">Лікарі</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="login.html">Особистий кабінет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <ul>
+            <li>м. Нікуди, вул. Курячого Горла, 404</li>
+            <li><a href="tel:+380000000000">+38 (000) 000-00-00</a></li>
+            <li><a href="mailto:zxcpudge4444@gmail.com">zxcpudge4444@gmail.com</a></li>
+            <li>Пн–Сб: 8:00–20:00, Нд: 9:00–15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wicked Medical</span>
+        <a href="#">Політика конфіденційності</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Wicked Medical</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.svg" alt="Логотип Wicked Medical"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li class="active"><a href="about.html">Про нас</a></li>
+        <li>
+          <a href="services.html">Послуги</a>
+          <ul class="submenu">
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </li>
+        <li><a href="doctors.html">Лікарі</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li id="login-link"><a href="login.html">Авторизація</a></li>
+      </ul>
+    </nav>
+    <a href="order.html" class="btn header-btn">Записатися</a>
+  </header>
+  <main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Головна</a> / Про нас</div>
+      <h1>Про Wicked Medical</h1>
+      <p>Клініка сімейної медицини у Нікудах. Працюємо з 2011 року.</p>
+    </div>
+  </section>
+
+    <section class="section">
+      <div class="container about-grid" style="grid-template-columns: 1fr 480px">
+        <div class="story">
+          <h2>Історія клініки</h2>
+          <p>Клініка відкрилася у 2011 році як кабінет сімейного лікаря. Зараз у нас шість кабінетів, лабораторія та відділення УЗД.</p>
+          <p>Результати аналізів і висновки лікарів можна переглянути в особистому кабінеті на сайті.</p>
+        </div>
+        <div class="card stats">
+          <div><div class="stat__value">2011</div><div class="stat__label">рік відкриття</div></div>
+          <div><div class="stat__value">6</div><div class="stat__label">кабінетів</div></div>
+          <div><div class="stat__value">8</div><div class="stat__label">лікарів</div></div>
+          <div><div class="stat__value">7 днів</div><div class="stat__label">на тиждень</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head"><h2>Що є в клініці</h2></div>
+        <div class="grid grid-3">
+          <div class="card info-card" style="background: var(--bg); border: none">
+            <h3>Лабораторія</h3>
+            <p>Загальні та біохімічні аналізи, гормони, інфекції.</p>
+          </div>
+          <div class="card info-card" style="background: var(--bg); border: none">
+            <h3>УЗД та ЕКГ</h3>
+            <p>УЗД органів, ЕхоКГ, холтер і добовий моніторинг тиску.</p>
+          </div>
+          <div class="card info-card" style="background: var(--bg); border: none">
+            <h3>Особистий кабінет</h3>
+            <p>Запис, історія візитів і результати аналізів.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Керівництво клініки</h2>
+          <a href="doctors.html" class="btn btn--outline">Усі лікарі</a>
+        </div>
+        <div class="grid grid-4">
+          <article class="card doctor-card" data-category="therapy">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1645066928295-2506defde470?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Віктор Гончар, головний лікар, терапевт" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Віктор Гончар</h3>
+              <p class="doctor-card__spec">Головний лікар, терапевт</p>
+              <p class="doctor-card__exp">Стаж 22 роки</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="cardio">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Олена Коваль, завідувачка кардіології" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Олена Коваль</h3>
+              <p class="doctor-card__spec">Завідувачка кардіології</p>
+              <p class="doctor-card__exp">Стаж 12 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="diag">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1770134223774-13b735e29201?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Ірина Шевченко, завідувачка діагностики" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Ірина Шевченко</h3>
+              <p class="doctor-card__spec">Завідувачка діагностики</p>
+              <p class="doctor-card__exp">Стаж 15 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+          <article class="card doctor-card" data-category="lab">
+            <img class="doctor-card__photo" src="https://images.unsplash.com/photo-1712215544003-af10130f8eb3?w=600&h=760&fit=crop&crop=faces&auto=format&q=80" alt="Максим Бондар, керівник лабораторії" loading="lazy">
+            <div class="doctor-card__info">
+              <h3>Максим Бондар</h3>
+              <p class="doctor-card__spec">Керівник лабораторії</p>
+              <p class="doctor-card__exp">Стаж 7 років</p>
+            </div>
+            <a href="order.html" class="btn btn--ghost btn--block">Записатися на прийом</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-dark.svg" alt="Wicked Medical">
+          <p>Багатопрофільна клініка у Нікудах: терапія, кардіологія, аналізи та діагностика.</p>
+        </div>
+        <div>
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="doctors.html">Лікарі</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="login.html">Особистий кабінет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="service.html">Терапія</a></li>
+            <li><a href="service.html">Кардіологія</a></li>
+            <li><a href="service.html">Аналізи</a></li>
+            <li><a href="service.html">Діагностика</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <ul>
+            <li>м. Нікуди, вул. Курячого Горла, 404</li>
+            <li><a href="tel:+380000000000">+38 (000) 000-00-00</a></li>
+            <li><a href="mailto:zxcpudge4444@gmail.com">zxcpudge4444@gmail.com</a></li>
+            <li>Пн–Сб: 8:00–20:00, Нд: 9:00–15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wicked Medical</span>
+        <a href="#">Політика конфіденційності</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
